@@ -1,0 +1,164 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #d9bcaf;
+  color: #333;
+  margin: 0;
+  padding: 40px;
+  margin-left: 220px;
+}
+
+.meu-gif {
+  width: 1500px;       /* Largura fixa */
+  height: auto;       /* Mantém proporção */
+  max-width: 100%;    /* Responsivo */
+  display: block;
+  padding: 0;
+  margin-right: 100px;
+
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.intro {
+    flex: 1;
+  width: 60%;
+  min-width: 300px;
+}
+
+.intro h1 {
+  font-size: 60px;
+  color: #0b4472;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.skills h1{
+   font-size: 60px;
+  color: #0b4472;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.intro .highlight {
+  color: #0047FF;
+  font-weight: bold;
+}
+
+.linkedin-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #b7ff43;
+  color: #000;
+  padding: 10px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.profile-card {
+  width: 30%;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.profile-img {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 15px;
+}
+
+.profile-card h2 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.profile-card .subtitle {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.contacts p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.social-media-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: left;
+  margin-top: 20px;
+}
+
+.social-media-buttons a {
+  font-size: 24px;
+  color: #fff;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.social-media-buttons a:hover {
+  transform: scale(1.1);
+  background-color: #283d3b;
+}
+
+/* Define o layout geral da header */
+.header {
+  display: flex;
+}
+
+/* Sidebar fixa à esquerda */
+.sidebar {
+  width: 180px;
+  height: 100vh;
+  background-color:#30504d;
+  padding-top: 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* Estilo da navegação */
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 20px;
+}
+
+/* Estilo dos links */
+.sidebar nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 0;
+  font-size: 18px;
+  transition: color 0.3s, transform 0.2s;
+}
+
+/* Efeito hover */
+.sidebar nav a:hover {
+  color: #8a9688;
+  transform: translateX(5px);
+}
+
+h1{
+   font-size: 60px;
+  color: #be259d;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+
